@@ -1,0 +1,116 @@
+:root {
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --text: #1b1b1f;
+  --muted: #55555f;
+  --line: #e7e3dc;
+  --accent: #0e6a80;
+  --accent-soft: #e3f1f4;
+  --radius: 18px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111214;
+    --surface: #1b1c1f;
+    --text: #f2f2f4;
+    --muted: #a9a9b3;
+    --line: #2c2d31;
+    --accent: #6fd0e3;
+    --accent-soft: #15333a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.top, main, footer {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.top { padding-top: 32px; }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  min-height: 44px;
+}
+
+.mark { width: 32px; height: 32px; }
+.sail-main { fill: var(--accent); }
+.sail-jib { fill: var(--accent); opacity: 0.55; }
+.hull { fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; }
+
+main { flex: 1; padding-top: 12vh; padding-bottom: 64px; }
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px;
+}
+
+.lead { font-size: 1.25rem; color: var(--muted); margin: 0; max-width: 34em; }
+
+h2 { font-size: 1.25rem; letter-spacing: -0.01em; margin: 0 0 8px; }
+
+.card {
+  margin-top: 48px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.card p:last-child { margin-bottom: 0; color: var(--muted); }
+
+.tag {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.contact { margin-top: 48px; }
+.contact p { margin: 0; color: var(--muted); }
+
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+footer {
+  padding-top: 24px;
+  padding-bottom: 32px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+footer p { margin: 0; }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .s { fill: #0e6a80; } .h { fill: none; stroke: #1b1b1f; stroke-width: 2; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) { .s { fill: #6fd0e3; } .h { stroke: #f2f2f4; } }
+  </style>
+  <path class="s" d="M15 4 L15 25 L5 25 Z"/>
+  <path class="s" opacity="0.55" d="M17 8 L26 25 L17 25 Z"/>
+  <path class="h" d="M4 27.5 Q16 31 28 27.5"/>
+</svg>
